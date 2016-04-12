@@ -1,7 +1,7 @@
 ### To do List:
 
 #### Done:
-- [ ] Start/End Base Case
+- [x] Start/End Base Case
   
 #### To do:
 - [ ] Graphical representation
