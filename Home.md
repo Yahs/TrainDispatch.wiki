@@ -1,9 +1,9 @@
 ### To do List:
 
-## Done:
+#### Done:
 - [ ] Start/End Base Case
   
-## To do:
+#### To do:
 - [ ] Graphical representation
     Fixed graph with stations howing how train will run
     Base class must also work accordingly
@@ -12,4 +12,4 @@
 - [ ] Station class
 - [ ] Timer class
 - [ ] Proprity Queue
-- [ ]Optimal Case
+- [ ] Optimal Case
