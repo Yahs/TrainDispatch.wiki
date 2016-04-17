@@ -2,6 +2,7 @@
 
 #### Done:
 - [x] Start/End Base Case
+- [x] Station class
   
 #### To do:
 - [ ] Graphical representation
@@ -9,7 +10,6 @@
     Base class must also work accordingly)
 - [ ] Train class
     (Position, etc)
-- [ ] Station class
 - [ ] Timer class
 - [ ] Proprity Queue
 - [ ] Optimal Case
